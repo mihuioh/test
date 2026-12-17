@@ -1,21 +1,43 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
+    "name": "태영부동산 공인중개사 사무소",
+    "ceo": "오미희",
     "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
+    "phone": "055-222-5002",
+    "mobile": "010-4948-9756",
+    "regNo": "48125-2021-00014",
     "bizNo": "",
-    "address": "",
+    "address": "경남 창원시 마산합포구 노산서18길 80, 롯데캐슬프리미어 상가동 109호",
     "kakao": "",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "ㄱ태영부동산 로고.png",
+    "photo": "인스타.png"
   },
-  "area": "",
+  "area": "교방교원회원",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "48125",
+      "name": "경남 창원시 마산합포구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "교방",
+      "code": "48125",
+      "dongs": [
+        "교방동"
+      ]
+    },
+    {
+      "name": "마산합포구 기타",
+      "code": "48125"
+    }
+  ],
+  "news": {
+    "extra": [
+      "롯데캐슬.푸르지오.한신더휴"
+    ]
+  }
 }
